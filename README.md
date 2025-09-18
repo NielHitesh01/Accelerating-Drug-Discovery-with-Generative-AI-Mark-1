@@ -1,1 +1,1 @@
-# Accelerating-Drug-Discovery-with-Generative-AI-Mark-1
+# Accelerating-Drug-Discovery-with-Generative-AI
